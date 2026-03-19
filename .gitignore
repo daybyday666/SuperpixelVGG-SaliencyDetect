@@ -1,0 +1,29 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Model/data artifacts (optional; keep if you don't want to upload large files)
+*.pth
+
+# Generated visualization outputs (avoid uploading extra result png files)
+comparison_*.png
+saliency_heatmap*.png
+two_stage*.png
+slic_demo.png
+masked_image*.png
+feature_triplet_demo.png
